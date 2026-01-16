@@ -1,0 +1,75 @@
+{
+  "users": [],
+  "attendance": [],
+  "payroll": [],
+  "config": {
+    "appName": "KMclocky",
+    "tagline": "Tepat dan Tertuju",
+    "logoUrl": "",
+    "idCardTemplateUrl": "",
+    "footerText": null,
+    "themeColor": "#3b82f6",
+    "fontColor": "#ffffff",
+    "buttonColor": "#2563eb",
+    "customRoles": [
+      "Teknisi",
+      "Owner",
+      "HR",
+      "Supervisor",
+      "Leader",
+      "Security",
+      "Crew"
+    ],
+    "shifts": [
+      {
+        "name": "Pagi",
+        "start": "08:00",
+        "end": "16:00"
+      },
+      {
+        "name": "Siang",
+        "start": "14:00",
+        "end": "22:00"
+      },
+      {
+        "name": "Malam",
+        "start": "22:00",
+        "end": "06:00"
+      }
+    ],
+    "breakShifts": [
+      {
+        "name": "Istirahat 1",
+        "start": "12:00",
+        "end": "13:00"
+      },
+      {
+        "name": "Istirahat 2",
+        "start": "15:00",
+        "end": "15:30"
+      },
+      {
+        "name": "Istirahat 3",
+        "start": "18:00",
+        "end": "19:00"
+      },
+      {
+        "name": "Istirahat 4",
+        "start": "20:00",
+        "end": "20:30"
+      }
+    ],
+    "lateCompensationMinutes": 0,
+    "officeLocation": {
+      "lat": -6.2,
+      "lng": 106.816666,
+      "radius": 100,
+      "address": "Jakarta Office"
+    },
+    "github": {
+      "username": null,
+      "repo": null,
+      "token": null
+    }
+  }
+}
